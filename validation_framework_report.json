@@ -1,0 +1,53 @@
+[
+    {
+        "validation": "missing_values",
+        "details": {
+            "txn_id": 0,
+            "submission_date": 0,
+            "txn_date": 0,
+            "amount_raw": 0,
+            "currency_raw": 0,
+            "vendor_raw": 0,
+            "description": 0,
+            "department": 0,
+            "cost_center": 0,
+            "submitted_by": 0,
+            "receipt_attached": 0,
+            "notes": 0,
+            "department_clean": 1122,
+            "vendor_clean": 0,
+            "amount_clean": 2895,
+            "currency_clean": 2733,
+            "exchange_rate_used": 294,
+            "amount_inr": 2895,
+            "submission_date_clean": 73,
+            "txn_date_clean": 485,
+            "is_duplicate": 0,
+            "duplicate_of": 18711,
+            "vendor_raw_cleaned": 0,
+            "is_personal": 0,
+            "is_flagged": 0,
+            "flag_reason": 16987,
+            "approval_status": 0,
+            "category": 0,
+            "confidence": 0,
+            "reasoning": 0
+        }
+    },
+    {
+        "validation": "duplicate_rows",
+        "count": 0
+    },
+    {
+        "validation": "negative_amounts",
+        "count": 1524
+    },
+    {
+        "validation": "personal_expenses",
+        "count": 1595
+    },
+    {
+        "validation": "low_confidence_classifications",
+        "count": 7733
+    }
+]
